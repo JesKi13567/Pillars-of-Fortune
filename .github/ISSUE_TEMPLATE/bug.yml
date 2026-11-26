@@ -1,0 +1,70 @@
+name: Bug report
+description: 报告地图问题 / Report a map issue
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢报告问题！请尽量填写完整信息，以便快速定位。
+        Thanks for reporting! Please fill in as much detail as possible.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 确认 / Checklist
+      options:
+        - label: 我已使用最新版地图 / I am using the latest map
+          required: true
+        - label: 我已确认游戏版本在地图支持范围内 / I confirm the game version is supported by the map
+          required: true
+        - label: 我已确认没有打开的相同或类似 issue / I confirm there are no identical or similar open issues
+          required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: 版本 / Version
+      description: Map + Minecraft
+      placeholder: e.g. v1.2.3 For MC26.4
+    validations:
+      required: true
+
+  - type: dropdown
+    id: environment
+    attributes:
+      label: 运行环境（服务端） / Environment (Server)
+      description: 单人游戏（自己作为房主）请选择对应的加载器。Spigot、Paper 等插件服务端不在支持范围内。 / Singleplayer (hosting your own world) should select the corresponding loader. Plugin servers such as Spigot or Paper are out of scope.
+      options:
+        - 原版 Vanilla
+        - Fabric
+        - NeoForge
+        - 其他（在模组列表中注明）/ Other (note in mod list)
+    validations:
+      required: true
+
+  - type: textarea
+    id: mods
+    attributes:
+      label: 模组列表 / Mod list
+      description: 请列出所有模组和数据包；若未使用，则填写“无”。 / List all mods and datapacks; if none, write "None".
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤 / Steps to reproduce
+      placeholder: |
+        1. /function jkpof:init
+        2. 观察到 ... / Observed ...
+        3. 日志为 ... / The log shows ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望结果 / Expected behavior
+    validations:
+      required: true

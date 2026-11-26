@@ -1,6 +1,8 @@
 execute as @s[scores={jkpof.damage.source.last=0}] run function jkpof:state/1/hurt/sub/death/victim_ {type: self}
 execute as @s[scores={jkpof.damage.source.last=1..}] run function jkpof:state/1/hurt/sub/death/victim_ {type: murder}
 
+execute as @s[scores={jkpof.damage.type.last=0}] run tellraw @a ["", {storage: "jk:pof", interpret: true, nbt: "txt.DOF", color: "red"}, {translate: "death.attack.generic.player", with: [{selector: "@s"}, {selector: "@a[limit=1, tag=jkpof_murder]"}]}]
+
 execute as @s[scores={jkpof.damage.type.last=201}] run tellraw @a ["", {storage: "jk:pof", interpret: true, nbt: "txt.DOF", color: "red"}, {translate: "death.attack.player", with: [{selector: "@s"}, {selector: "@a[limit=1, tag=jkpof_murder]"}]}]
 execute as @s[scores={jkpof.damage.type.last=202}] run tellraw @a ["", {storage: "jk:pof", interpret: true, nbt: "txt.DOF", color: "red"}, {translate: "death.attack.arrow", with: [{selector: "@s"}, {selector: "@a[limit=1, tag=jkpof_murder]"}]}]
 execute as @s[scores={jkpof.damage.type.last=203}] run tellraw @a ["", {storage: "jk:pof", interpret: true, nbt: "txt.DOF", color: "red"}, {translate: "death.attack.trident", with: [{selector: "@s"}, {selector: "@a[limit=1, tag=jkpof_murder]"}]}]
