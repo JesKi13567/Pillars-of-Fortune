@@ -75,6 +75,7 @@ scoreboard players reset * jkpof.spawn_egg.dolphin
 scoreboard players reset * jkpof.spawn_egg.drowned
 scoreboard players reset * jkpof.spawn_egg.enderman
 scoreboard players reset * jkpof.spawn_egg.endermite
+scoreboard players reset * jkpof.spawn_egg.frostbite
 scoreboard players reset * jkpof.spawn_egg.goat
 scoreboard players reset * jkpof.spawn_egg.guardian
 scoreboard players reset * jkpof.spawn_egg.hoglin

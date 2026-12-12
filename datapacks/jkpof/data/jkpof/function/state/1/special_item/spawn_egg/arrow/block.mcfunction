@@ -43,6 +43,7 @@ execute if items entity @s container.0 dolphin_spawn_egg run function jkpof:stat
 execute if items entity @s container.0 drowned_spawn_egg run function jkpof:state/1/special_item/spawn_egg/arrow/type {type: hostile, entity: drowned}
 execute if items entity @s container.0 enderman_spawn_egg run function jkpof:state/1/special_item/spawn_egg/arrow/type {type: hostile, entity: enderman}
 execute if items entity @s container.0 endermite_spawn_egg run function jkpof:state/1/special_item/spawn_egg/arrow/type {type: hostile, entity: endermite}
+function jkpof:state/frostbite/arrow
 execute if items entity @s container.0 goat_spawn_egg run function jkpof:state/1/special_item/spawn_egg/arrow/type {type: hostile, entity: goat}
 execute if items entity @s container.0 guardian_spawn_egg run function jkpof:state/1/special_item/spawn_egg/arrow/type {type: hostile, entity: guardian}
 execute if items entity @s container.0 hoglin_spawn_egg run function jkpof:state/1/special_item/spawn_egg/arrow/type {type: hostile, entity: hoglin}

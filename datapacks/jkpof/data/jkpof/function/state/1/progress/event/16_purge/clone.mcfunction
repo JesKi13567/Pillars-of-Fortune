@@ -29,6 +29,7 @@ execute as @s[type=endermite] summon endermite run function jkpof:state/1/progre
 execute as @s[type=evoker] summon evoker run function jkpof:state/1/progress/event/16_purge/data with storage jk:pof data.purge
 execute as @s[type=fox] summon fox run function jkpof:state/1/progress/event/16_purge/data with storage jk:pof data.purge
 execute as @s[type=frog] summon frog run function jkpof:state/1/progress/event/16_purge/data with storage jk:pof data.purge
+function jkpof:state/frostbite/clone
 execute as @s[type=ghast] summon ghast run function jkpof:state/1/progress/event/16_purge/data with storage jk:pof data.purge
 execute as @s[type=glow_squid] summon glow_squid run function jkpof:state/1/progress/event/16_purge/data with storage jk:pof data.purge
 execute as @s[type=goat] summon goat run function jkpof:state/1/progress/event/16_purge/data with storage jk:pof data.purge

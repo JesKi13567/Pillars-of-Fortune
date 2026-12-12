@@ -1,7 +1,16 @@
 {
   "pack": {
     "min_format": 121,
-    "max_format": 121,
+    "max_format": 129,
     "description": "Pillars of Fortune, by JK137"
+  },
+  "overlays": {
+    "entries": [
+      {
+        "min_format": 129,
+        "max_format": 129,
+        "directory": "26_4"
+      }
+    ]
   }
 }

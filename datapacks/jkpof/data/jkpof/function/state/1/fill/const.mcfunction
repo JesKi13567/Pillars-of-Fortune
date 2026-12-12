@@ -1281,3 +1281,4 @@ $execute if score $(tar) jkpof.int matches 1280 run fill $(x1) $(y1) $(z1) $(x2)
 $execute if score $(tar) jkpof.int matches 1281 run fill $(x1) $(y1) $(z1) $(x2) $(y2) $(z2) yellow_wool_stairs replace bedrock strict
 $execute if score $(tar) jkpof.int matches 1282 run fill $(x1) $(y1) $(z1) $(x2) $(y2) $(z2) zombie_head replace bedrock strict
 $execute if score $(tar) jkpof.int matches 1283 run fill $(x1) $(y1) $(z1) $(x2) $(y2) $(z2) zombie_wall_head replace bedrock strict
+$execute if score $(tar) jkpof.int matches 1284.. run function jkpof:state/1/fill/const_extra {tar: '$(tar)', x1: '$(x1)', y1: '$(y1)', z1: '$(z1)', x2: '$(x2)', y2: '$(y2)', z2: '$(z2)'}

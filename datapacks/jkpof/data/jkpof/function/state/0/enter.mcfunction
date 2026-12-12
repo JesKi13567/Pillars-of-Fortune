@@ -20,6 +20,12 @@ gamemode adventure @a
 execute if score #ctrl_lang jkpof.int matches 0.. run tellraw @a [{storage: "jk:pof", interpret: true, nbt: "txt.POF.show", color: "yellow"}, {storage: "jk:pof", interpret: true, nbt: "txt.game.reset", color: "green"}]
 function jkpof:state/0/interaction/ctrl/time/set
 
+# 彩蛋换皮
+execute store result score #lobby_egg jkpof.int run random value 1..3
+execute if score #lobby_egg jkpof.int matches 1 run item replace entity @e[type=item_display, tag=jkpof_egg, limit=1] container.0 with egg
+execute if score #lobby_egg jkpof.int matches 2 run item replace entity @e[type=item_display, tag=jkpof_egg, limit=1] container.0 with blue_egg
+execute if score #lobby_egg jkpof.int matches 3 run item replace entity @e[type=item_display, tag=jkpof_egg, limit=1] container.0 with brown_egg
+
 # 恢复由“混合”导致的事件+分数为1
 execute if score #event_mix_1 jkpof.int matches 1 run scoreboard players set #event_plus_1 jkpof.int 0
 execute if score #event_mix_2 jkpof.int matches 1 run scoreboard players set #event_plus_2 jkpof.int 0

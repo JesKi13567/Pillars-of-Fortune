@@ -246,6 +246,7 @@ scoreboard objectives add jkpof.spawn_egg.dolphin used:dolphin_spawn_egg ""
 scoreboard objectives add jkpof.spawn_egg.drowned used:drowned_spawn_egg ""
 scoreboard objectives add jkpof.spawn_egg.enderman used:enderman_spawn_egg ""
 scoreboard objectives add jkpof.spawn_egg.endermite used:endermite_spawn_egg ""
+function jkpof:state/frostbite/score_new
 scoreboard objectives add jkpof.spawn_egg.goat used:goat_spawn_egg ""
 scoreboard objectives add jkpof.spawn_egg.guardian used:guardian_spawn_egg ""
 scoreboard objectives add jkpof.spawn_egg.hoglin used:hoglin_spawn_egg ""
@@ -556,7 +557,7 @@ summon text_display 0 66.75 -116 {Tags: ["jkpof", "jkpof_display_ctrl_others_sho
 
 # 彩蛋
 summon interaction -15.75 64.0 -103.75 {Tags: ["jkpof", "jkpof_egg", "jkpof_silent"], response: true, width: .5, height: .5}
-summon item_display -15.87 64.15 -103.87 {Tags: ["jkpof", "jkpof_egg"], transformation: {left_rotation: [0f, 0f, 0f, 1f], right_rotation: [0f, 0f, 0f, 1f], scale: [.45f, .45f, .45f], translation: [0f, 0f, 0f]}, item: {id: "egg"}, Rotation: [135f, 45f]}
+summon item_display -15.87 64.15 -103.87 {Tags: ["jkpof", "jkpof_egg"], transformation: {left_rotation: [0f, 0f, 0f, 1f], right_rotation: [0f, 0f, 0f, 1f], scale: [.45f, .45f, .45f], translation: [0f, 0f, 0f]}, Rotation: [135f, 45f]}
 
 # 统计信息
 summon interaction 0 64.01 -96.0 {Tags: ["jkpof", "jkpof_stats", "jkpof_silent"], response: true, width: 2, height: .1}
