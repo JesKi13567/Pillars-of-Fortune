@@ -15,9 +15,11 @@ execute if score #ctrl_item_prop_chance jkpof.int matches 5 as @s[scores={jkpof.
 execute store result score @s[scores={jkpof.item.is_prop=1..}] jkpof.item.order run random value 1..23
 execute unless score #ctrl_lang jkpof.int matches 2 run scoreboard players set @s[scores={jkpof.item.order=1}] jkpof.item.order 0
 
-execute if score #ctrl_ban_spawn_egg.ender_dragon jkpof.int matches 1 store result score @s[scores={jkpof.item.order=24}] jkpof.item.order run function jkpof:state/random/item/ban_spawn_egg
-execute if score #ctrl_ban_spawn_egg.warden jkpof.int matches 1 store result score @s[scores={jkpof.item.order=25}] jkpof.item.order run function jkpof:state/random/item/ban_spawn_egg
-execute if score #ctrl_ban_spawn_egg.wither jkpof.int matches 1 store result score @s[scores={jkpof.item.order=26}] jkpof.item.order run function jkpof:state/random/item/ban_spawn_egg
+execute if score #ctrl_ban.death_note jkpof.int matches 1 store result score @s[scores={jkpof.item.order=0..1}] jkpof.item.order run random value 3..23
+execute if score #ctrl_ban.creative jkpof.int matches 1 store result score @s[scores={jkpof.item.order=2}] jkpof.item.order run random value 3..23
+execute if score #ctrl_ban.spawn_egg.ender_dragon jkpof.int matches 1 store result score @s[scores={jkpof.item.order=24}] jkpof.item.order run function jkpof:state/random/item/ban_spawn_egg
+execute if score #ctrl_ban.spawn_egg.warden jkpof.int matches 1 store result score @s[scores={jkpof.item.order=25}] jkpof.item.order run function jkpof:state/random/item/ban_spawn_egg
+execute if score #ctrl_ban.spawn_egg.wither jkpof.int matches 1 store result score @s[scores={jkpof.item.order=26}] jkpof.item.order run function jkpof:state/random/item/ban_spawn_egg
 
 # 应用
 scoreboard players operation @e[type=fishing_bobber, tag=!jkpof] jkpof.item.count = @s jkpof.item.count

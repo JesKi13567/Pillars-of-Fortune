@@ -53,6 +53,8 @@ data modify entity @e[type=text_display, tag=jkpof_display_ctrl_spawn_protect, l
 data modify entity @e[type=text_display, tag=jkpof_display_ctrl_zero_friction, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.special_rules.zero_friction.name", color: "green"}]
 
 data modify entity @e[type=text_display, tag=jkpof_display_ctrl_ban_spawn_egg, tag=global, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.ban_spawn_egg", color: "gold"}]
+function jkpof:state/0/interaction/lobby/item/ban/prop_show {name: 'death_note', color: 'dark_red'}
+function jkpof:state/0/interaction/lobby/item/ban/prop_show {name: 'creative', color: 'gold'}
 
 data modify entity @e[type=text_display, tag=jkpof_display_ctrl_preset, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.presets", color: "green"}]
 data modify entity @e[type=text_display, tag=jkpof_display_ctrl_event_preset, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.top.events", color: "aqua"}, " ", {storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.presets"}]

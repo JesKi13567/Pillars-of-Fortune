@@ -91,7 +91,13 @@ execute if score #lobby_item jkpof.int matches ..4 run data modify entity @e[typ
 execute if score #lobby_item jkpof.int matches 5.. run data modify entity @e[type=text_display, tag=jkpof_lobby_const_top_items, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.top.items.p2", color: "red", bold: true}]
 
 # 禁用刷怪蛋
-execute unless score #lobby_item jkpof.int matches 2 as @e[type=text_display, tag=jkpof_display_ctrl_ban_spawn_egg] run data modify entity @s view_range set value false
-execute unless score #lobby_item jkpof.int matches 2 as @e[type=item_display, tag=jkpof_display_ctrl_ban_spawn_egg] run data modify entity @s view_range set value false
-execute if score #lobby_item jkpof.int matches 2 as @e[type=text_display, tag=jkpof_display_ctrl_ban_spawn_egg] run data modify entity @s view_range set value true
-execute if score #lobby_item jkpof.int matches 2 as @e[type=item_display, tag=jkpof_display_ctrl_ban_spawn_egg] run data modify entity @s view_range set value true
+execute unless score #lobby_item jkpof.int matches 2 as @e[type=#jkpof:safe, tag=jkpof_display_ctrl_ban_spawn_egg] run data modify entity @s view_range set value 0
+execute if score #lobby_item jkpof.int matches 2 as @e[type=#jkpof:safe, tag=jkpof_display_ctrl_ban_spawn_egg] run data modify entity @s view_range set value 1
+
+# 禁用死亡笔记
+execute unless score #lobby_item jkpof.int matches 11 as @e[type=text_display, tag=jkpof_display_ctrl_ban_death_note, limit=1] run data modify entity @s view_range set value 0
+execute if score #lobby_item jkpof.int matches 11 as @e[type=text_display, tag=jkpof_display_ctrl_ban_death_note, limit=1] run data modify entity @s view_range set value 1
+
+# 禁用创世神
+execute unless score #lobby_item jkpof.int matches 27 as @e[type=text_display, tag=jkpof_display_ctrl_ban_creative, limit=1] run data modify entity @s view_range set value 0
+execute if score #lobby_item jkpof.int matches 27 as @e[type=text_display, tag=jkpof_display_ctrl_ban_creative, limit=1] run data modify entity @s view_range set value 1

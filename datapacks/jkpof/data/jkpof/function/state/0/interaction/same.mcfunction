@@ -3,9 +3,11 @@ execute as @s[tag=!jkpof_silent] run scoreboard players set #countdown jkpof.int
 
 execute as @s[tag=jkpof_ctrl_event_preset] run function jkpof:state/0/interaction/lobby/event/preset/global
 
-execute as @s[tag=jkpof_ctrl_ban_spawn_egg, tag=ender_dragon] run function jkpof:state/0/interaction/lobby/item/ban_spawn_egg {id: 'ender_dragon'}
-execute as @s[tag=jkpof_ctrl_ban_spawn_egg, tag=warden] run function jkpof:state/0/interaction/lobby/item/ban_spawn_egg {id: 'warden'}
-execute as @s[tag=jkpof_ctrl_ban_spawn_egg, tag=wither] run function jkpof:state/0/interaction/lobby/item/ban_spawn_egg {id: 'wither'}
+execute as @s[tag=jkpof_ctrl_ban_spawn_egg, tag=ender_dragon] run function jkpof:state/0/interaction/lobby/item/ban/spawn_egg {id: 'ender_dragon'}
+execute as @s[tag=jkpof_ctrl_ban_spawn_egg, tag=warden] run function jkpof:state/0/interaction/lobby/item/ban/spawn_egg {id: 'warden'}
+execute as @s[tag=jkpof_ctrl_ban_spawn_egg, tag=wither] run function jkpof:state/0/interaction/lobby/item/ban/spawn_egg {id: 'wither'}
+execute as @s[tag=jkpof_ctrl_ban_death_note] run function jkpof:state/0/interaction/lobby/item/ban/prop {id: 11, name: 'death_note', color: 'dark_red'}
+execute as @s[tag=jkpof_ctrl_ban_creative] run function jkpof:state/0/interaction/lobby/item/ban/prop {id: 27, name: 'creative', color: 'gold'}
 
 execute as @s[tag=jkpof_ctrl_game_mode] run function jkpof:state/0/interaction/ctrl/item/game_mode
 

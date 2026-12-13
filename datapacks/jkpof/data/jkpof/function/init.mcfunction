@@ -376,10 +376,15 @@ summon item_display -10 64.25 -100.0 {Tags: ["jkpof", "jkpof_display_lobby_item"
 summon item_display -10 64.25 -100.5 {Tags: ["jkpof", "jkpof_display_lobby_item", "26"], brightness: {block: 15, sky: 15}, transformation: {left_rotation: [0f, 0f, 0f, 1f], right_rotation: [0f, 0f, 0f, 1f], scale: [.45f, .45f, .45f], translation: [0f, 0f, 0f]}, item: {id: "magenta_glazed_terracotta", components: {enchantment_glint_override: true}}, Rotation: [90f, 0f]}
 summon item_display -10 64.25 -101.0 {Tags: ["jkpof", "jkpof_display_lobby_item", "27"], brightness: {block: 15, sky: 15}, transformation: {left_rotation: [0f, 0f, 0f, 1f], right_rotation: [0f, 0f, 0f, 1f], scale: [.45f, .45f, .45f], translation: [0f, 0f, 0f]}, item: {id: "command_block", components: {enchantment_glint_override: true}}, Rotation: [90f, 0f]}
 
+# 道具概率
+summon interaction -9.5 64.25 -103 {Tags: ["jkpof", "jkpof_ctrl", "jkpof_ctrl_item_prop_chance"], response: true, width: .5, height: .5}
+summon text_display -9.5 65.05 -103 {Tags: ["jkpof", "jkpof_display_ctrl_item_prop_chance"], brightness: {block: 15, sky: 15}, billboard: "center"}
+summon text_display -9.5 64.5 -103 {Tags: ["jkpof", "jkpof_display_show_ctrl_item_prop_chance"], brightness: {block: 15, sky: 15}, billboard: "center"}
+
 # 禁用刷怪蛋
-scoreboard players set #ctrl_ban_spawn_egg.ender_dragon jkpof.int 0
-scoreboard players set #ctrl_ban_spawn_egg.warden jkpof.int 0
-scoreboard players set #ctrl_ban_spawn_egg.wither jkpof.int 0
+scoreboard players set #ctrl_ban.spawn_egg.ender_dragon jkpof.int 0
+scoreboard players set #ctrl_ban.spawn_egg.warden jkpof.int 0
+scoreboard players set #ctrl_ban.spawn_egg.wither jkpof.int 0
 
 summon text_display -8.0 64.65 -99.5 {Tags: ["jkpof", "jkpof_display_ctrl_ban_spawn_egg", "global"], brightness: {block: 15, sky: 15}, billboard: "center", view_range: 0}
 
@@ -390,6 +395,18 @@ summon interaction -8.0 64.0 -100.0 {Tags: ["jkpof", "jkpof_ctrl_ban_spawn_egg",
 summon item_display -8.0 64.25 -99.0 {Tags: ["jkpof", "jkpof_display_ctrl_ban_spawn_egg", "ender_dragon"], brightness: {block: 15, sky: 15}, transformation: {left_rotation: [0f, 0f, 0f, 1f], right_rotation: [0f, 0f, 0f, 1f], scale: [.4f, .4f, .4f], translation: [0f, 0f, 0f]}, item: {id: "ender_dragon_spawn_egg"}, view_range: 0, Rotation: [90f, 0f]}
 summon item_display -8.0 64.25 -99.5 {Tags: ["jkpof", "jkpof_display_ctrl_ban_spawn_egg", "warden"], brightness: {block: 15, sky: 15}, transformation: {left_rotation: [0f, 0f, 0f, 1f], right_rotation: [0f, 0f, 0f, 1f], scale: [.4f, .4f, .4f], translation: [0f, 0f, 0f]}, item: {id: "warden_spawn_egg"}, view_range: 0, Rotation: [90f, 0f]}
 summon item_display -8.0 64.25 -100.0 {Tags: ["jkpof", "jkpof_display_ctrl_ban_spawn_egg", "wither"], brightness: {block: 15, sky: 15}, transformation: {left_rotation: [0f, 0f, 0f, 1f], right_rotation: [0f, 0f, 0f, 1f], scale: [.4f, .4f, .4f], translation: [0f, 0f, 0f]}, item: {id: "wither_spawn_egg"}, view_range: 0, Rotation: [90f, 0f]}
+
+# 禁用死亡笔记
+scoreboard players set #ctrl_ban.death_note jkpof.int 0
+
+summon interaction -8.0 64.0 -98.0 {Tags: ["jkpof", "jkpof_ctrl_ban_death_note"], response: true, width: .5, height: .5}
+summon text_display -8.0 64.0 -98.0 {Tags: ["jkpof", "jkpof_display_ctrl_ban_death_note"], brightness: {block: 15, sky: 15}, billboard: "center", view_range: 0}
+
+# 禁用创世神
+scoreboard players set #ctrl_ban.creative jkpof.int 0
+
+summon interaction -8.0 64.0 -101.0 {Tags: ["jkpof", "jkpof_ctrl_ban_creative"], response: true, width: .5, height: .5}
+summon text_display -8.0 64.0 -101.0 {Tags: ["jkpof", "jkpof_display_ctrl_ban_creative"], brightness: {block: 15, sky: 15}, billboard: "center", view_range: 0}
 
 #- 事件
 scoreboard players set #event_order jkpof.int 0
@@ -494,7 +511,7 @@ summon text_display 0 67.55 -100 {Tags: ["jkpof", "jkpof_display_ctrl_game_mode"
 summon text_display 0 67.0 -100 {Tags: ["jkpof", "jkpof_display_show_ctrl_game_mode"], brightness: {block: 15, sky: 15}, billboard: "center"}
 
 ## 随机物品给予
-summon text_display -2 68.5 -110 {Tags: ["jkpof", "jkpof_display_ctrl_item_show"], brightness: {block: 15, sky: 15}, billboard: "center"}
+summon text_display -2 67.5 -110 {Tags: ["jkpof", "jkpof_display_ctrl_item_show"], brightness: {block: 15, sky: 15}, billboard: "center"}
 
 # 分配模式
 summon interaction -2 64.25 -110 {Tags: ["jkpof", "jkpof_ctrl", "jkpof_ctrl_item_mode"], response: true, width: .5, height: .5}
@@ -510,11 +527,6 @@ summon text_display -2 65.5 -110 {Tags: ["jkpof", "jkpof_display_show_ctrl_item_
 summon interaction -2 66.25 -110 {Tags: ["jkpof", "jkpof_ctrl", "jkpof_ctrl_item_time"], response: true, width: .5, height: .5}
 summon text_display -2 67.05 -110 {Tags: ["jkpof", "jkpof_display_ctrl_item_time"], brightness: {block: 15, sky: 15}, billboard: "center"}
 summon text_display -2 66.5 -110 {Tags: ["jkpof", "jkpof_display_show_ctrl_item_time"], brightness: {block: 15, sky: 15}, billboard: "center"}
-
-# 道具概率
-summon interaction -2 67.25 -110 {Tags: ["jkpof", "jkpof_ctrl", "jkpof_ctrl_item_prop_chance"], response: true, width: .5, height: .5}
-summon text_display -2 68.05 -110 {Tags: ["jkpof", "jkpof_display_ctrl_item_prop_chance"], brightness: {block: 15, sky: 15}, billboard: "center"}
-summon text_display -2 67.5 -110 {Tags: ["jkpof", "jkpof_display_show_ctrl_item_prop_chance"], brightness: {block: 15, sky: 15}, billboard: "center"}
 
 ## 柱子
 summon text_display 0 67.5 -110 {Tags: ["jkpof", "jkpof_display_ctrl_pillar_show"], brightness: {block: 15, sky: 15}, billboard: "center"}
