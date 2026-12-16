@@ -26,3 +26,8 @@ execute if score #ctrl_pillar_distance jkpof.int matches 2 run data modify entit
 
 # 高度
 data modify entity @e[type=text_display, tag=jkpof_display_show_ctrl_pillar_height, limit=1] text set value {score: {name: "#ctrl_pillar_height", objective: "jkpof.int"}, color: "yellow"}
+
+# 中心柱子
+execute if score #ctrl_pillar_center jkpof.int matches 0 run data modify entity @e[type=text_display, tag=jkpof_display_show_ctrl_pillar_center, limit=1] text set value {storage: "jk:pof", interpret: true, nbt: "txt.lobby.bool.disabled.common", color: "yellow"}
+execute if score #ctrl_pillar_center jkpof.int matches 1 run data modify entity @e[type=text_display, tag=jkpof_display_show_ctrl_pillar_center, limit=1] text set value {text: "1×1", color: "yellow"}
+execute if score #ctrl_pillar_center jkpof.int matches 2 run data modify entity @e[type=text_display, tag=jkpof_display_show_ctrl_pillar_center, limit=1] text set value {text: "3×3", color: "yellow"}

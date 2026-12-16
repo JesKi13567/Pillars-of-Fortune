@@ -141,7 +141,7 @@ execute if score #ctrl_natural_regen jkpof.int matches 0 run gamerule natural_he
 execute if score #ctrl_advancement jkpof.int matches 1 run gamerule show_advancement_messages true
 execute if score #ctrl_locator_bar jkpof.int matches 1 run gamerule locator_bar true
 worldborder set 49
-kill @e[type=marker, tag=!jkpof_player_spawn, tag=!jkpof_marker_text]
+kill @e[type=marker, tag=!jkpof_player_spawn, tag=!jkpof_marker_text, tag=!jkpof_pillar_center]
 kill @e[type=item_display, tag=jkpof_null_bomb_show]
 scoreboard players set #event_ctrl_real jkpof.int 0
 execute if score #event_ctrl jkpof.int matches 1.. run scoreboard players set #event_ctrl_real jkpof.int 1
@@ -255,12 +255,20 @@ summon item_display 0 -70 0 {Tags: ["jkpof", "jkpof_height_barrier", "min"], bri
 # 幸运之钓-水池
 execute if score #ctrl_game_mode jkpof.int matches 1 run data modify storage jk:pof data.pool.h set from storage jk:pof data.pillar.h
 execute if score #ctrl_game_mode jkpof.int matches 1 run data modify storage jk:pof data.pool.r set from storage jk:pof data.ground_radius.r
+execute if score #ctrl_game_mode jkpof.int matches 1 if score #ctrl_pillar_height jkpof.int matches 21.. run data modify storage jk:pof data.pool.y1 set value "~-19"
+execute if score #ctrl_game_mode jkpof.int matches 1 if score #ctrl_pillar_height jkpof.int matches 21.. run data modify storage jk:pof data.pool.y2 set value "~-20"
+execute if score #ctrl_game_mode jkpof.int matches 1 if score #ctrl_pillar_height jkpof.int matches ..20 if score #ctrl_upside_down jkpof.int matches 1 run data modify storage jk:pof data.pool.y1 set value "~-19"
+execute if score #ctrl_game_mode jkpof.int matches 1 if score #ctrl_pillar_height jkpof.int matches ..20 if score #ctrl_upside_down jkpof.int matches 1 run data modify storage jk:pof data.pool.y2 set value "~-20"
+execute if score #ctrl_game_mode jkpof.int matches 1 if score #ctrl_pillar_height jkpof.int matches ..20 if score #ctrl_upside_down jkpof.int matches 0 run data modify storage jk:pof data.pool.y1 set value "2"
+execute if score #ctrl_game_mode jkpof.int matches 1 if score #ctrl_pillar_height jkpof.int matches ..20 if score #ctrl_upside_down jkpof.int matches 0 run data modify storage jk:pof data.pool.y2 set value "3"
+execute if score #ctrl_game_mode jkpof.int matches 1 if score #ctrl_ground_shape jkpof.int matches 0 run data modify storage jk:pof data.pool.shape set value "circle"
+execute if score #ctrl_game_mode jkpof.int matches 1 if score #ctrl_ground_shape jkpof.int matches 1 run data modify storage jk:pof data.pool.shape set value "square"
 execute if score #ctrl_game_mode jkpof.int matches 1 run function jkpof:state/1/fill/pool with storage jk:pof data.pool
 
 # 柱子初始
-execute if score #ctrl_upside_down jkpof.int matches 0 as @e[type=marker, tag=jkpof_player_spawn] at @s run fill ~ ~-1 ~ ~ 1 ~ bedrock strict
-execute if score #ctrl_upside_down jkpof.int matches 1 as @e[type=marker, tag=jkpof_player_spawn] at @s run fill ~ ~3 ~ ~ 49 ~ bedrock strict
-execute if score #ctrl_upside_down jkpof.int matches 1 as @e[type=marker, tag=jkpof_player_spawn] at @s run setblock ~ ~-1 ~ bedrock strict
+execute if score #ctrl_upside_down jkpof.int matches 0 as @e[type=marker, tag=jkpof_pillar] at @s run fill ~ ~-1 ~ ~ 1 ~ bedrock strict
+execute if score #ctrl_upside_down jkpof.int matches 1 as @e[type=marker, tag=jkpof_pillar] at @s run fill ~ ~3 ~ ~ 49 ~ bedrock strict
+execute if score #ctrl_upside_down jkpof.int matches 1 as @e[type=marker, tag=jkpof_pillar] at @s run setblock ~ ~-1 ~ bedrock strict
 
 # 地图确认
 function jkpof:state/0/interaction/ctrl/ground/map/set

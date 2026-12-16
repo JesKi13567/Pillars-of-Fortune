@@ -10,6 +10,10 @@ data modify entity @e[type=text_display, tag=jkpof_display_show_ctrl_ground_radi
 execute store result storage jk:pof data.ground_radius.r int 1 run scoreboard players get #ctrl_ground_radius jkpof.int
 data modify storage jk:pof data.map.r set from storage jk:pof data.ground_radius.r
 
+# 形状
+execute if score #ctrl_ground_shape jkpof.int matches 0 run data modify entity @e[type=text_display, tag=jkpof_display_show_ctrl_ground_shape, limit=1] text set value {text: "●", color: "yellow"}
+execute if score #ctrl_ground_shape jkpof.int matches 1 run data modify entity @e[type=text_display, tag=jkpof_display_show_ctrl_ground_shape, limit=1] text set value {text: "■", color: "yellow"}
+
 # 地面种类
 execute if score #ctrl_ground_type jkpof.int matches 0 run data modify entity @e[type=item_display, tag=jkpof_display_ctrl_ground_type, limit=1] item.id set value "chiseled_stone_bricks"
 execute if score #ctrl_ground_type jkpof.int matches 0 run data modify entity @e[type=text_display, tag=jkpof_display_text, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.bool.diff", color: "aqua"}, " ", {storage: "jk:pof", interpret: true, nbt: "txt.lobby.global.random", color: "yellow"}]

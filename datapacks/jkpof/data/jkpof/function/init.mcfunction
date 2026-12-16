@@ -376,11 +376,6 @@ summon item_display -10 64.25 -100.0 {Tags: ["jkpof", "jkpof_display_lobby_item"
 summon item_display -10 64.25 -100.5 {Tags: ["jkpof", "jkpof_display_lobby_item", "26"], brightness: {block: 15, sky: 15}, transformation: {left_rotation: [0f, 0f, 0f, 1f], right_rotation: [0f, 0f, 0f, 1f], scale: [.45f, .45f, .45f], translation: [0f, 0f, 0f]}, item: {id: "magenta_glazed_terracotta", components: {enchantment_glint_override: true}}, Rotation: [90f, 0f]}
 summon item_display -10 64.25 -101.0 {Tags: ["jkpof", "jkpof_display_lobby_item", "27"], brightness: {block: 15, sky: 15}, transformation: {left_rotation: [0f, 0f, 0f, 1f], right_rotation: [0f, 0f, 0f, 1f], scale: [.45f, .45f, .45f], translation: [0f, 0f, 0f]}, item: {id: "command_block", components: {enchantment_glint_override: true}}, Rotation: [90f, 0f]}
 
-# 道具概率
-summon interaction -9.5 64.25 -103 {Tags: ["jkpof", "jkpof_ctrl", "jkpof_ctrl_item_prop_chance"], response: true, width: .5, height: .5}
-summon text_display -9.5 65.05 -103 {Tags: ["jkpof", "jkpof_display_ctrl_item_prop_chance"], brightness: {block: 15, sky: 15}, billboard: "center"}
-summon text_display -9.5 64.5 -103 {Tags: ["jkpof", "jkpof_display_show_ctrl_item_prop_chance"], brightness: {block: 15, sky: 15}, billboard: "center"}
-
 # 禁用刷怪蛋
 scoreboard players set #ctrl_ban.spawn_egg.ender_dragon jkpof.int 0
 scoreboard players set #ctrl_ban.spawn_egg.warden jkpof.int 0
@@ -511,7 +506,7 @@ summon text_display 0 67.55 -100 {Tags: ["jkpof", "jkpof_display_ctrl_game_mode"
 summon text_display 0 67.0 -100 {Tags: ["jkpof", "jkpof_display_show_ctrl_game_mode"], brightness: {block: 15, sky: 15}, billboard: "center"}
 
 ## 随机物品给予
-summon text_display -2 67.5 -110 {Tags: ["jkpof", "jkpof_display_ctrl_item_show"], brightness: {block: 15, sky: 15}, billboard: "center"}
+summon text_display -2 68.5 -110 {Tags: ["jkpof", "jkpof_display_ctrl_item_show"], brightness: {block: 15, sky: 15}, billboard: "center"}
 
 # 分配模式
 summon interaction -2 64.25 -110 {Tags: ["jkpof", "jkpof_ctrl", "jkpof_ctrl_item_mode"], response: true, width: .5, height: .5}
@@ -528,8 +523,13 @@ summon interaction -2 66.25 -110 {Tags: ["jkpof", "jkpof_ctrl", "jkpof_ctrl_item
 summon text_display -2 67.05 -110 {Tags: ["jkpof", "jkpof_display_ctrl_item_time"], brightness: {block: 15, sky: 15}, billboard: "center"}
 summon text_display -2 66.5 -110 {Tags: ["jkpof", "jkpof_display_show_ctrl_item_time"], brightness: {block: 15, sky: 15}, billboard: "center"}
 
+# 道具概率
+summon interaction -2 67.25 -110 {Tags: ["jkpof", "jkpof_ctrl", "jkpof_ctrl_item_prop_chance"], response: true, width: .5, height: .5}
+summon text_display -2 68.05 -110 {Tags: ["jkpof", "jkpof_display_ctrl_item_prop_chance"], brightness: {block: 15, sky: 15}, billboard: "center"}
+summon text_display -2 67.5 -110 {Tags: ["jkpof", "jkpof_display_show_ctrl_item_prop_chance"], brightness: {block: 15, sky: 15}, billboard: "center"}
+
 ## 柱子
-summon text_display 0 67.5 -110 {Tags: ["jkpof", "jkpof_display_ctrl_pillar_show"], brightness: {block: 15, sky: 15}, billboard: "center"}
+summon text_display 0 68.5 -110 {Tags: ["jkpof", "jkpof_display_ctrl_pillar_show"], brightness: {block: 15, sky: 15}, billboard: "center"}
 
 # 种类
 summon interaction 0 64.25 -110 {Tags: ["jkpof", "jkpof_ctrl", "jkpof_ctrl_pillar_type"], response: true, width: .5, height: .5}
@@ -546,8 +546,13 @@ summon interaction 0 66.25 -110 {Tags: ["jkpof", "jkpof_ctrl", "jkpof_ctrl_pilla
 summon text_display 0 67.05 -110 {Tags: ["jkpof", "jkpof_display_ctrl_pillar_distance"], brightness: {block: 15, sky: 15}, billboard: "center"}
 summon text_display 0 66.5 -110 {Tags: ["jkpof", "jkpof_display_show_ctrl_pillar_distance"], brightness: {block: 15, sky: 15}, billboard: "center"}
 
+# 中心柱子
+summon interaction 0 67.25 -110 {Tags: ["jkpof", "jkpof_ctrl", "jkpof_ctrl_pillar_center"], response: true, width: .5, height: .5}
+summon text_display 0 68.05 -110 {Tags: ["jkpof", "jkpof_display_ctrl_pillar_center"], brightness: {block: 15, sky: 15}, billboard: "center"}
+summon text_display 0 67.5 -110 {Tags: ["jkpof", "jkpof_display_show_ctrl_pillar_center"], brightness: {block: 15, sky: 15}, billboard: "center"}
+
 ## 地面
-summon text_display 2 67.5 -110 {Tags: ["jkpof", "jkpof_display_ctrl_ground_show"], brightness: {block: 15, sky: 15}, billboard: "center"}
+summon text_display 2 68.5 -110 {Tags: ["jkpof", "jkpof_display_ctrl_ground_show"], brightness: {block: 15, sky: 15}, billboard: "center"}
 
 # 种类
 summon interaction 2 64.25 -110 {Tags: ["jkpof", "jkpof_ctrl", "jkpof_ctrl_ground_type"], response: true, width: .5, height: .5}
@@ -563,6 +568,11 @@ summon text_display 2 65.5 -110 {Tags: ["jkpof", "jkpof_display_show_ctrl_ground
 summon interaction 2 66.25 -110 {Tags: ["jkpof", "jkpof_ctrl", "jkpof_ctrl_ground_floor"], response: true, width: .5, height: .5}
 summon text_display 2 67.05 -110 {Tags: ["jkpof", "jkpof_display_ctrl_ground_floor"], brightness: {block: 15, sky: 15}, billboard: "center"}
 summon text_display 2 66.5 -110 {Tags: ["jkpof", "jkpof_display_show_ctrl_ground_floor"], brightness: {block: 15, sky: 15}, billboard: "center"}
+
+# 形状
+summon interaction 2 67.25 -110 {Tags: ["jkpof", "jkpof_ctrl", "jkpof_ctrl_ground_shape"], response: true, width: .5, height: .5}
+summon text_display 2 68.05 -110 {Tags: ["jkpof", "jkpof_display_ctrl_ground_shape"], brightness: {block: 15, sky: 15}, billboard: "center"}
+summon text_display 2 67.5 -110 {Tags: ["jkpof", "jkpof_display_show_ctrl_ground_shape"], brightness: {block: 15, sky: 15}, billboard: "center"}
 
 ## 杂项
 summon text_display 0 66.75 -116 {Tags: ["jkpof", "jkpof_display_ctrl_others_show"], brightness: {block: 15, sky: 15}, billboard: "center"}

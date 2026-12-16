@@ -30,27 +30,29 @@ data modify entity @e[type=text_display, tag=jkpof_display_ctrl_pillar_type, lim
 data modify entity @e[type=text_display, tag=jkpof_display_ctrl_pillar_count, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.pillar.count", color: "green"}]
 data modify entity @e[type=text_display, tag=jkpof_display_ctrl_pillar_height, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.pillar.height", color: "green"}]
 data modify entity @e[type=text_display, tag=jkpof_display_ctrl_pillar_distance, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.pillar.distance", color: "green"}]
+data modify entity @e[type=text_display, tag=jkpof_display_ctrl_pillar_center, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.pillar.center", color: "green"}]
 
 data modify entity @e[type=text_display, tag=jkpof_display_ctrl_ground_show, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.ground.name", color: "gold"}]
 data modify entity @e[type=text_display, tag=jkpof_display_ctrl_ground_type, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.global.type", color: "green"}]
 data modify entity @e[type=text_display, tag=jkpof_display_ctrl_ground_radius, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.ground.radius", color: "green"}]
 data modify entity @e[type=text_display, tag=jkpof_display_ctrl_ground_floor, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.ground.floor_count", color: "green"}]
+data modify entity @e[type=text_display, tag=jkpof_display_ctrl_ground_shape, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.ground.shape", color: "green"}]
 
 data modify entity @e[type=text_display, tag=jkpof_display_ctrl_others_show, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.others.name", color: "gold"}]
-data modify entity @e[type=text_display, tag=jkpof_display_ctrl_time, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.others.time", color: "green"}]
 data modify entity @e[type=text_display, tag=jkpof_display_ctrl_natural_regen, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.others.natural_regen", color: "green"}]
+data modify entity @e[type=text_display, tag=jkpof_display_ctrl_time, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.others.time", color: "green"}]
 data modify entity @e[type=text_display, tag=jkpof_display_ctrl_advancement, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.others.advancement", color: "green"}]
+data modify entity @e[type=text_display, tag=jkpof_display_ctrl_player_list, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.others.player_list", color: "green"}]
 data modify entity @e[type=text_display, tag=jkpof_display_ctrl_locator_bar, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.others.locator_bar", color: "green"}]
 data modify entity @e[type=text_display, tag=jkpof_display_ctrl_actionbar, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.others.actionbar", color: "green"}]
 data modify entity @e[type=text_display, tag=jkpof_display_ctrl_bossbar, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.others.bossbar", color: "green"}]
-data modify entity @e[type=text_display, tag=jkpof_display_ctrl_player_list, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.others.player_list", color: "green"}]
 
 data modify entity @e[type=text_display, tag=jkpof_display_ctrl_special_rules_show, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.special_rules.name", color: "gold"}]
 data modify entity @e[type=text_display, tag=jkpof_display_ctrl_upside_down, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.special_rules.upside_down.name", color: "green"}]
 data modify entity @e[type=text_display, tag=jkpof_display_ctrl_double_health, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.special_rules.double_health.name", color: "green"}]
 data modify entity @e[type=text_display, tag=jkpof_display_ctrl_init_tool, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.special_rules.init_tool.name", color: "green"}]
-data modify entity @e[type=text_display, tag=jkpof_display_ctrl_spawn_protect, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.special_rules.spawn_protect.name", color: "green"}]
 data modify entity @e[type=text_display, tag=jkpof_display_ctrl_zero_friction, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.special_rules.zero_friction.name", color: "green"}]
+data modify entity @e[type=text_display, tag=jkpof_display_ctrl_spawn_protect, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.special_rules.spawn_protect.name", color: "green"}]
 
 data modify entity @e[type=text_display, tag=jkpof_display_ctrl_ban_spawn_egg, tag=global, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.ban_spawn_egg", color: "gold"}]
 function jkpof:state/0/interaction/lobby/item/ban/prop_show {name: 'death_note', color: 'dark_red'}

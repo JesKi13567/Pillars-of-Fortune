@@ -24,10 +24,10 @@ execute if score #ctrl_upside_down jkpof.int matches 1 if score #ctrl_ground_typ
 execute if score #ctrl_upside_down jkpof.int matches 1 if score #ctrl_ground_type jkpof.int matches 1 if score #ctrl_ground_floor jkpof.int matches 5 run function jkpof:state/1/fill/random {tar: '#ground', x1: '-24', y1: '54', z1: '-24', x2: '24', y2: '50', z2: '24'}
 
 # 柱子
-execute if score #ctrl_pillar_type jkpof.int matches 0 if score #ctrl_upside_down jkpof.int matches 0 as @e[type=marker, tag=jkpof_player_spawn] at @s run function jkpof:state/1/fill/random {tar: '#pillar', x1: '~', y1: '~-2', z1: '~', x2: '~', y2: '1', z2: '~'}
-execute if score #ctrl_pillar_type jkpof.int matches 0 if score #ctrl_upside_down jkpof.int matches 1 as @e[type=marker, tag=jkpof_player_spawn] at @s run function jkpof:state/1/fill/random {tar: '#pillar', x1: '~', y1: '~3', z1: '~', x2: '~', y2: '49', z2: '~'}
+execute if score #ctrl_pillar_type jkpof.int matches 0 if score #ctrl_upside_down jkpof.int matches 0 as @e[type=marker, tag=jkpof_pillar] at @s run function jkpof:state/1/fill/random {tar: '#pillar', x1: '~', y1: '~-2', z1: '~', x2: '~', y2: '1', z2: '~'}
+execute if score #ctrl_pillar_type jkpof.int matches 0 if score #ctrl_upside_down jkpof.int matches 1 as @e[type=marker, tag=jkpof_pillar] at @s run function jkpof:state/1/fill/random {tar: '#pillar', x1: '~', y1: '~3', z1: '~', x2: '~', y2: '49', z2: '~'}
 execute if score #ctrl_pillar_type jkpof.int matches 1 store result score #pillar jkpof.int run function jkpof:state/random/block
-execute if score #ctrl_pillar_type jkpof.int matches 1 if score #ctrl_upside_down jkpof.int matches 0 at @e[type=marker, tag=jkpof_player_spawn] run function jkpof:state/1/fill/const {tar: '#pillar', x1: '~', y1: '~-2', z1: '~', x2: '~', y2: '1', z2: '~'}
-execute if score #ctrl_pillar_type jkpof.int matches 1 if score #ctrl_upside_down jkpof.int matches 1 at @e[type=marker, tag=jkpof_player_spawn] run function jkpof:state/1/fill/const {tar: '#pillar', x1: '~', y1: '~3', z1: '~', x2: '~', y2: '49', z2: '~'}
-execute if score #ctrl_pillar_type jkpof.int matches 3 if score #ctrl_upside_down jkpof.int matches 0 as @e[type=marker, tag=jkpof_player_spawn] at @s run fill ~ ~-2 ~ ~ 1 ~ air strict
-execute if score #ctrl_pillar_type jkpof.int matches 3 if score #ctrl_upside_down jkpof.int matches 1 as @e[type=marker, tag=jkpof_player_spawn] at @s run fill ~ ~3 ~ ~ 49 ~ air strict
+execute if score #ctrl_pillar_type jkpof.int matches 1 if score #ctrl_upside_down jkpof.int matches 0 at @e[type=marker, tag=jkpof_pillar] run function jkpof:state/1/fill/const {tar: '#pillar', x1: '~', y1: '~-2', z1: '~', x2: '~', y2: '1', z2: '~'}
+execute if score #ctrl_pillar_type jkpof.int matches 1 if score #ctrl_upside_down jkpof.int matches 1 at @e[type=marker, tag=jkpof_pillar] run function jkpof:state/1/fill/const {tar: '#pillar', x1: '~', y1: '~3', z1: '~', x2: '~', y2: '49', z2: '~'}
+execute if score #ctrl_pillar_type jkpof.int matches 3 if score #ctrl_upside_down jkpof.int matches 0 as @e[type=marker, tag=jkpof_pillar] at @s run fill ~ ~-2 ~ ~ 1 ~ air strict
+execute if score #ctrl_pillar_type jkpof.int matches 3 if score #ctrl_upside_down jkpof.int matches 1 as @e[type=marker, tag=jkpof_pillar] at @s run fill ~ ~3 ~ ~ 49 ~ air strict

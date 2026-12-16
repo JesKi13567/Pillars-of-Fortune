@@ -42,5 +42,5 @@ execute if score #style_temp jkpof.int matches 17 run data modify storage jk:pof
 function jkpof:state/1/fill/map/type/mix/floor with storage jk:pof data.map
 
 # 柱子
-execute if score #ctrl_upside_down jkpof.int matches 0 as @e[type=marker, tag=jkpof_player_spawn] at @s run function jkpof:state/1/fill/map/type/forest/pillar {y1: '-2', y2: '1'}
-execute if score #ctrl_upside_down jkpof.int matches 1 as @e[type=marker, tag=jkpof_player_spawn] at @s run function jkpof:state/1/fill/map/type/forest/pillar {y1: '3', y2: '49'}
+execute if score #ctrl_upside_down jkpof.int matches 0 as @e[type=marker, tag=jkpof_pillar] at @s run function jkpof:state/1/fill/map/type/forest/pillar {y1: '-2', y2: '1'}
+execute if score #ctrl_upside_down jkpof.int matches 1 as @e[type=marker, tag=jkpof_pillar] at @s run function jkpof:state/1/fill/map/type/forest/pillar {y1: '3', y2: '49'}

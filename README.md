@@ -45,25 +45,27 @@ The language can be switched near the lobby spawn point (has hint in initial), a
 |**柱子**|种类|包含随机，会被**地图**影响|
 ||高度|越大则顶部离地面越远|
 ||间距|越大则离其他柱子越远|
+||中心柱子|选项包含 *已禁用/1×1/3×3*（默认 *已禁用*）|
 |**地面**|种类|包含随机，会被**地图**影响|
 ||半径|越大则地面越宽|
 ||层数|越大则地面越厚|
-|**杂项**|时间|选择白天黑夜及昼夜交替|
+||形状|选项包含 *●/■*（默认 *●*）|
+|**杂项**|自然回血|玩家是否可吃普通食物回血|
+||时间|选择白天黑夜及昼夜交替|
 ||夜视|玩家是否获得夜视效果|
-||自然回血|玩家是否可吃普通食物回血|
 ||进度展示|可避免其他玩家知晓你是否获得某物品|
+||列表生命值|可关闭显示|
 ||定位栏|展示经验栏上的玩家位置|
 ||动作栏倒计时|可关闭显示|
 ||事件进度条|可关闭显示|
-||列表生命值|可关闭显示|
 ||**预设**|设置项的预设|
 |**地图**| \ |包含随机，将影响柱子和地面，开局时会显示名称，亦可自定义|
 |**特殊规则**|颠倒模式|玩家初始获得「重力装置」*2，柱子将在地面下方生成，部分事件会被影响。|
 ||双倍生命值| \ |
 ||初始工具|玩家初始获得「挖掘一切」*1。|
 ||奖励箱|玩家初始获得「战利品箱」*1。|
-||出生点保护|玩家初始被迷你版「囚笼」保护。|
 ||零摩擦弹性碰撞试验场|所有玩家和生物都没有摩擦力，碰撞均为弹性碰撞，且没有摔落伤害。|
+||出生点保护|玩家初始被迷你版「囚笼」保护。|
 
 以下设置在「游戏」附近调整。
 
@@ -203,25 +205,27 @@ The language can be switched near the lobby spawn point (has hint in initial), a
 |**柱子**|種類|包含隨機，會被**地圖**影響|
 ||高度|越大則頂部離地面越遠|
 ||間距|越大則離其他柱子越遠|
+||中心柱子|選項包含 *已停用/1×1/3×3*（預設 *已停用*）|
 |**地面**|種類|包含隨機，會被**地圖**影響|
 ||半徑|越大則地面越寬|
 ||層數|越大則地面越厚|
-|**雜項**|時間|選擇白天黑夜及晝夜交替|
+||形狀|選項包含 *●/■*（預設 *●*）|
+|**雜項**|自然回血|玩家是否可吃普通食物回血|
+||時間|選擇白天黑夜及晝夜交替|
 ||夜視|玩家是否獲得夜視效果|
-||自然回血|玩家是否可吃普通食物回血|
 ||進度展示|可避免其他玩家知曉你是否獲得某物品|
+||列表生命值|可關閉顯示|
 ||定位條|展示經驗條上的玩家位置|
 ||動作欄倒數計時|可關閉顯示|
 ||事件進度條|可關閉顯示|
-||列表生命值|可關閉顯示|
 ||**預設集**|設定項目的預設|
 |**地圖**| \ |包含隨機，將影響柱子和地面，開場時會顯示名稱，亦可自訂|
 |**特殊規則**|顛倒模式|玩家初始獲得「重力裝置」* 2，柱子將在地面下方生成，部分事件會被影響。|
 ||雙倍生命值| \ |
 ||初始工具|玩家初始獲得「挖掘一切」* 1。|
 ||獎勵箱|玩家初始獲得「戰利品箱」* 1。|
-||重生點保護|玩家初始被迷你版「牢籠」保護。|
 ||零摩擦彈性碰撞試驗場|所有玩家和生物都沒有摩擦力，碰撞均為彈性碰撞，且沒有摔落傷害。|
+||重生點保護|玩家初始被迷你版「牢籠」保護。|
 
 以下設定在「遊戲」附近調整。
 
@@ -360,25 +364,27 @@ All settings can be configured in the lobby.
 |**Pillars**|Type|Includes Random; affected by the **Map Theme** setting|
 ||Height|Higher value = top farther from the ground|
 ||Distance|Higher value = farther from other pillars|
+||Center Pillar|Including the options of *Disabled/1×1/3×3* (Default: *Disabled*)|
 |**Ground**|Type|Includes Random; affected by the **Map Theme** setting|
 ||Radius|Higher value = wider ground|
 ||Floor Count|Higher value = thicker ground|
-|**Others**|Time|Select day or night, and day-night cycle|
+||Shape|Including the options of *●/■* (Default: *●*)|
+|**Others**|Natural Regeneration|Whether players can regenerate health by eating common food|
+||Time|Select day or night, and day-night cycle|
 ||Night Vision|Whether players receive the Night Vision effect|
-||Natural Regeneration|Whether players can regenerate health by eating common food|
 ||Show Advancements|Prevents other players from knowing if you've received specific items|
+||List Health|Can toggle its display|
 ||Locator Bar|Whether to display player positions on the experience bar|
 ||Action Bar Countdown|Can toggle its display|
 ||Event Progress Bar|Can toggle its display|
-||List Health|Can toggle its display|
 ||**Presets**|Settings' presets|
 |**Map Theme**| \ |Includes Random; affects Pillars & Ground; if enabled, the theme name will be displayed at the beginning, can also be customized|
 |**Special Rules**|Upside Down Mode|Players get "Gravity Device"*2 on spawn, the pillars are under the ground, some events will be influenced.|
 ||Double Health| \ |
 ||Init Tool|Players get "Mine Everything"*1 on spawn.|
 ||Bonus Chest|Players get "Loot Chest"*1 on spawn.|
-||Spawn Protection|Players start protected by a mini "Cage".|
 ||Zero-Friction Elastic Collision Field|All players & mobs have no friction, all collisions are perfectly elastic, and there is no fall damage.|
+||Spawn Protection|Players start protected by a mini "Cage".|
 
 Following settings can be adjusted near the "Play" area.
 
@@ -410,7 +416,7 @@ Events are displayed in the lobby, and players can toggle their activation statu
 |Iron Torrent|Iron-made blocks and mobs fall from the sky.|
 |Loot Magnet|Nearby dropped items are attracted to players.|
 |Kid Mode|Set players' Scale to 1/2. Status resets on the next event.|
-|Touch Shuffle|Blocks (not including Water & Lava) players touch turn random. Status resets on the next event.|
+|Touch Shuffle|Blocks (not including Water & Lava) players touch turn into random ones. Status resets on the next event.|
 |The Purge|Kill all Non-Player Creatures (NPCs) on the field.|
 |Nuclear Peace|Split the map into 4 quadrants, randomly erase 1 of them. Max triggers 4 times.|
 
@@ -421,11 +427,11 @@ Event+ are variants of the original events.
 |-|-|
 |Tipped Rain|The Tipped Arrow will be continuously summoned above all players' heads.|
 |Snow Floor|Blocks beneath all players' feet will gradually transform into Powder Snow. Yellow Wool→Orange Wool→Red Wool→Powder Snow|
-|Thunder Doom|Max of 99 players will be struck by a Lightning Bolt, and a random slot in their inventory will receive a random enchantment.|
+|Thunder Doom|Max of 99 random players will be struck by a Lightning Bolt, and a random slot in their inventory will receive a random enchantment.|
 |Weightless Walk|All players will receive stronger Jump Boost + No Fall Damage effects.|
 |Null Chicken|Randomly select 2 players to form a horizontal projection line, then summon a Chicken at height-limit barrier. As it flies along this line, it will drop Null Bomb at regular intervals.|
 |Universal Swap|All players & mobs randomly swap positions, or not.|
-|Prop Drop|The next 3 prop drops will be randomly chosen from the following: 1. Any prop. (80%) 2. A random Enchanted Book. (10%) 3. A random Potion. (10%)|
+|Prop Drop|The next 3 prop drops will be randomly chosen from the following: 1. Any Prop. (80%) 2. A random Enchanted Book. (10%) 3. A random Potion. (10%)|
 |Horizontal Shield|Fill the horizontal surroundings of each player with Barrier.|
 |Glowing Coating|All entities are glowing.|
 |Mole Hour|One random player becomes a hidden mole, their identity is invisible. Status resets on the next event.|
@@ -433,7 +439,7 @@ Event+ are variants of the original events.
 |Copper Age|Copper-made blocks and mobs fall from the sky.|
 |Loot Repel|Nearby dropped items are repelled from players.|
 |Scale Roulette|Set players' Scale to 50%~125%. Status resets on the next event.|
-|Range Shuffle|Blocks (not including Water & Lava) in a wider range around players turn random. Status resets on the next event.|
+|Range Shuffle|Blocks in a wider area (not including Water & Lava) players touch turn into random ones. Status resets on the next event.|
 |Mirror Legion|Clone all Non-Player Creatures (NPCs) on the field.|
 |Amber Specimen|Split the map into 4 quadrants, randomly fill 1 of them with Orange Stained Glass. Max triggers 4 times.|
 
@@ -444,7 +450,7 @@ Items are also displayed in the lobby.
 |-|-|
 |Item Stack|Most non-durable items have a maximum stack size of 64.|
 |Netherite Ingot|Can be directly used to craft Netherite things.|
-|Spawn Egg|Creeper Spawn Egg: spawns Self-Igniting Creeper. Wolf, Cat & Parrot: they are tamed. Some mobs have more variants. Bow/Crossbow: Can shoot spawn eggs then summon them. Some of them can be banned below.|
+|Spawn Egg|Creeper Spawn Egg: spawns a Self-Igniting Creeper. Wolf, Cat & Parrot: they are tamed. Some mobs have more variants. Bow/Crossbow: Can shoot spawn eggs then summon them. Some of them can be banned below.|
 |Player Head|Players drop their own heads upon death.|
 |Enchanted Book|Press [Right Button] to enchant offhand item.|
 |Time Controller|Randomly trigger one of the following effects: 1. Freeze all NPCs on the field for 30s. (Stackable) 2. Skip 1/4 game day. 3. Freeze / Unfreeze the day-night cycle. 4. Change the day-night cycle rate.|
@@ -453,7 +459,7 @@ Items are also displayed in the lobby.
 |Aid Platform|Place a Slime Block platform under your feet.|
 |Warp Pearl|Teleport 20 blocks forward, passing through blocks.|
 |Elytra|Wear any chestplate, hold Elytra & sneak: chestplate grants glide. If attached, grant a random Firework Rocket.|
-|Death Note|The player whose name is written in this book has a chance of getting inevitable death in 40 seconds. When using, ensure it's on your mainhand, the content is one player's name and the book title is "DEATH NOTE". The initial/minimum probability is 50%, every use will reduce 100%. Consuming any of the following items will increase this probability: Apple : Golden Apple : Enchanted Golden Apple = 10% : 20% : 50%|
+|Death Note|The player whose name is written in this book has a chance of getting inevitable death in 40 seconds. When using, ensure it's in your mainhand; the content is one player's name and the book title is "DEATH NOTE". The initial/minimum probability is 50%; each use subtracts 100%. Consuming any of the following items will increase this probability: Apple : Golden Apple : Enchanted Golden Apple = 10% : 20% : 50%|
 |Super Star|Invulnerable for 15s.|
 |Place-Anywhere End Crystal| \ |
 |One-Hit Axe|1 Durability · 1B Damage|
@@ -464,10 +470,10 @@ Items are also displayed in the lobby.
 |Arch-Thief's Spectral Hand|Steal one inventory slot item from the pointed player.|
 |Beacon|Mainhand: Beacon + Offhand: Player Head + Sneak = Respawn & Join Team.|
 |Loot Chest|Random loot from vanilla Minecraft, which is doubled!|
-|Quick Defend Tower|It will build a tower soon after you place it.|
+|Quick Defense Tower|It will build a tower soon after you place it.|
 |TNT|Self-Igniting TNT & Throwable TNT: Explode in 3 seconds.|
 |Cage|Surrounds the player with two layers of Glass.|
-|Void Charm|When you fall into lower void, send you back.|
+|Void Charm|When you fall into the lower void, you are sent back.|
 |Gravity Device|Permanently reverse your gravity.|
 |Creatived!|Gain Creative Mode for 3s. This prop will be cleared in Creative Mode. It's not recommended to use Saved Hotbars.|
 
