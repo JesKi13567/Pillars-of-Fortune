@@ -1,2 +1,2 @@
 advancement revoke @s only jkpof:hurt/env/falling_block
-scoreboard players set @s jkpof.damage.type.now 321
+scoreboard players set @s jkpof.damage.type.now 311

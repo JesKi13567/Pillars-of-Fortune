@@ -1,2 +1,2 @@
 advancement revoke @s only jkpof:hurt/player/thorns
-function jkpof:state/1/hurt/player/_real {id: 206}
+function jkpof:state/1/hurt/player/_real {id: 209}
