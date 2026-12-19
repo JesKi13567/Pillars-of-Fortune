@@ -23,6 +23,8 @@ The language can be switched near the lobby spawn point (has hint in initial), a
 
 5. [命令](#命令)
 
+6. [更新日志](update_log.md)
+
 ### 介绍
 玩家初始生成在各个柱子顶端，每隔一段时间获得随机物品，最终目标是活到最后。
 - 若游戏模式为**幸运之钓**，则需要通过钓鱼获取物品。
