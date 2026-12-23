@@ -4,7 +4,7 @@ data modify storage jk:pof txt.map.title.16 set from storage jk:pof txt.map.glob
 data modify storage jk:pof txt.map.title.17 set from storage jk:pof txt.map.global.3f
 
 data modify entity @e[type=text_display, tag=jkpof_lobby_const_top_lore, limit=1] text set value ["", {storage: "jk:pof", interpret: true, nbt: "txt.POF.expand", color: "yellow"}, "\n", {text: "\
-v1.4.2 - MC26.3-26.4.x\
+v1.4.2 - MC1.21.11\
 ", color: "gold"}, "\n", {storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.top.description.p1", color: "green"}, "\n", {storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.top.description.p2", color: "green"}, "\n", {storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.top.description.p3", color: "green"}, "\n", {storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.top.lore.map_author", color: "aqua"}, {text: "JK137", color: "aqua"}, "\n", {storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.top.lore.who", color: "white"}]
 
 function jkpof:state/0/interaction/ctrl/preset/show_ctrl
@@ -51,7 +51,6 @@ data modify entity @e[type=text_display, tag=jkpof_display_ctrl_special_rules_sh
 data modify entity @e[type=text_display, tag=jkpof_display_ctrl_upside_down, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.special_rules.upside_down.name", color: "green"}]
 data modify entity @e[type=text_display, tag=jkpof_display_ctrl_double_health, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.special_rules.double_health.name", color: "green"}]
 data modify entity @e[type=text_display, tag=jkpof_display_ctrl_init_tool, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.special_rules.init_tool.name", color: "green"}]
-data modify entity @e[type=text_display, tag=jkpof_display_ctrl_zero_friction, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.special_rules.zero_friction.name", color: "green"}]
 data modify entity @e[type=text_display, tag=jkpof_display_ctrl_spawn_protect, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.special_rules.spawn_protect.name", color: "green"}]
 
 data modify entity @e[type=text_display, tag=jkpof_display_ctrl_ban_spawn_egg, tag=global, limit=1] text set value [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.ban_spawn_egg", color: "gold"}]

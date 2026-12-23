@@ -75,7 +75,6 @@ scoreboard players reset * jkpof.spawn_egg.dolphin
 scoreboard players reset * jkpof.spawn_egg.drowned
 scoreboard players reset * jkpof.spawn_egg.enderman
 scoreboard players reset * jkpof.spawn_egg.endermite
-scoreboard players reset * jkpof.spawn_egg.frostbite
 scoreboard players reset * jkpof.spawn_egg.goat
 scoreboard players reset * jkpof.spawn_egg.guardian
 scoreboard players reset * jkpof.spawn_egg.hoglin
@@ -282,11 +281,9 @@ scoreboard players operation #special_rules.count jkpof.int += #ctrl_double_heal
 scoreboard players operation #special_rules.count jkpof.int += #ctrl_init_tool jkpof.int
 scoreboard players operation #special_rules.count jkpof.int += #ctrl_bonus_chest jkpof.int
 scoreboard players operation #special_rules.count jkpof.int += #ctrl_spawn_protect jkpof.int
-scoreboard players operation #special_rules.count jkpof.int += #ctrl_zero_friction jkpof.int
 execute if score #special_rules.count jkpof.int matches 1.. run tellraw @a [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.special_rules.lore", color: "yellow"}]
 execute if score #ctrl_upside_down jkpof.int matches 1 run tellraw @a [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.special_rules.upside_down.name", color: "green"}]
 execute if score #ctrl_double_health jkpof.int matches 1 run tellraw @a [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.special_rules.double_health.name", color: "green"}]
 execute if score #ctrl_init_tool jkpof.int matches 1 run tellraw @a [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.special_rules.init_tool.name", color: "green"}]
 execute if score #ctrl_bonus_chest jkpof.int matches 1 run tellraw @a [{translate: "selectWorld.bonusItems", color: "green"}]
 execute if score #ctrl_spawn_protect jkpof.int matches 1 run tellraw @a [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.special_rules.spawn_protect.name", color: "green"}]
-execute if score #ctrl_zero_friction jkpof.int matches 1 run tellraw @a [{storage: "jk:pof", interpret: true, nbt: "txt.lobby.const.settings.special_rules.zero_friction.name", color: "green"}]

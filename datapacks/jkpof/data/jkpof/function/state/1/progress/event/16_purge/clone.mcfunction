@@ -29,7 +29,6 @@ execute as @s[type=endermite] summon endermite run function jkpof:state/1/progre
 execute as @s[type=evoker] summon evoker run function jkpof:state/1/progress/event/16_purge/data with storage jk:pof data.purge
 execute as @s[type=fox] summon fox run function jkpof:state/1/progress/event/16_purge/data with storage jk:pof data.purge
 execute as @s[type=frog] summon frog run function jkpof:state/1/progress/event/16_purge/data with storage jk:pof data.purge
-function jkpof:state/frostbite/clone
 execute as @s[type=ghast] summon ghast run function jkpof:state/1/progress/event/16_purge/data with storage jk:pof data.purge
 execute as @s[type=glow_squid] summon glow_squid run function jkpof:state/1/progress/event/16_purge/data with storage jk:pof data.purge
 execute as @s[type=goat] summon goat run function jkpof:state/1/progress/event/16_purge/data with storage jk:pof data.purge
@@ -70,7 +69,6 @@ execute as @s[type=spider] summon spider run function jkpof:state/1/progress/eve
 execute as @s[type=squid] summon squid run function jkpof:state/1/progress/event/16_purge/data with storage jk:pof data.purge
 execute as @s[type=stray] summon stray run function jkpof:state/1/progress/event/16_purge/data with storage jk:pof data.purge
 execute as @s[type=strider] summon strider run function jkpof:state/1/progress/event/16_purge/data with storage jk:pof data.purge
-execute as @s[type=sulfur_cube] summon sulfur_cube run function jkpof:state/1/progress/event/16_purge/data with storage jk:pof data.purge
 execute as @s[type=tadpole] summon tadpole run function jkpof:state/1/progress/event/16_purge/data with storage jk:pof data.purge
 execute as @s[type=trader_llama] summon trader_llama run function jkpof:state/1/progress/event/16_purge/data with storage jk:pof data.purge
 execute as @s[type=tropical_fish] summon tropical_fish run function jkpof:state/1/progress/event/16_purge/data with storage jk:pof data.purge

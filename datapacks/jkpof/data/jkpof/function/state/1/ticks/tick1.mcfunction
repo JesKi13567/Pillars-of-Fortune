@@ -36,5 +36,7 @@ execute as @e[type=marker, tag=jkpof_water] at @s run function jkpof:state/1/spe
 execute as @e[type=marker, tag=jkpof_touch_block] at @s if block ~ ~ ~ #air run kill @s
 execute if score #event_touch_change.block_type jkpof.int matches 0 as @e[type=marker, tag=jkpof_touch_block] at @s if block ~ ~ ~ #jkpof:touch_not_change run kill @s
 
-# 零摩擦弹性碰撞试验场
-execute if score #ctrl_zero_friction jkpof.int matches 1 as @e[type=#jkpof:mobs, tag=!jkpof_zero_friction] run function jkpof:state/1/special_item/zero_friction
+# 时间控制器倍率
+execute if score #prop.clock.freeze jkpof.int matches 1 run return 0
+execute if score #prop.clock.rate jkpof.int matches 2 run time add 9
+execute if score #prop.clock.rate jkpof.int matches 3 run time add 99

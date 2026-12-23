@@ -1,5 +1,5 @@
 # 幸运之柱 JK's Pillars of Fortune
-## v1.4.2 for MC26.3-26.4.x
+## v1.4.2 for MC1.21.11
 - [简体中文](#zh_cn)
 - [繁體中文](#zh_tw)
 - [English](#en_us)
@@ -66,7 +66,6 @@ The language can be switched near the lobby spawn point (has hint in initial), a
 ||双倍生命值| \ |
 ||初始工具|玩家初始获得「挖掘一切」*1。|
 ||奖励箱|玩家初始获得「战利品箱」*1。|
-||零摩擦弹性碰撞试验场|所有玩家和生物都没有摩擦力，碰撞均为弹性碰撞，且没有摔落伤害。|
 ||出生点保护|玩家初始被迷你版「囚笼」保护。|
 
 以下设置在「游戏」附近调整。
@@ -226,7 +225,6 @@ The language can be switched near the lobby spawn point (has hint in initial), a
 ||雙倍生命值| \ |
 ||初始工具|玩家初始獲得「挖掘一切」* 1。|
 ||獎勵箱|玩家初始獲得「戰利品箱」* 1。|
-||零摩擦彈性碰撞試驗場|所有玩家和生物都沒有摩擦力，碰撞均為彈性碰撞，且沒有摔落傷害。|
 ||重生點保護|玩家初始被迷你版「牢籠」保護。|
 
 以下設定在「遊戲」附近調整。
@@ -385,7 +383,6 @@ All settings can be configured in the lobby.
 ||Double Health| \ |
 ||Init Tool|Players get "Mine Everything"*1 on spawn.|
 ||Bonus Chest|Players get "Loot Chest"*1 on spawn.|
-||Zero-Friction Elastic Collision Field|All players & mobs have no friction, all collisions are perfectly elastic, and there is no fall damage.|
 ||Spawn Protection|Players start protected by a mini "Cage".|
 
 Following settings can be adjusted near the "Play" area.

@@ -36,5 +36,4 @@ scoreboard players set #ctrl_upside_down jkpof.int 0
 scoreboard players set #ctrl_double_health jkpof.int 0
 scoreboard players set #ctrl_init_tool jkpof.int 0
 scoreboard players set #ctrl_bonus_chest jkpof.int 0
-scoreboard players set #ctrl_zero_friction jkpof.int 0
 scoreboard players set #ctrl_spawn_protect jkpof.int 0

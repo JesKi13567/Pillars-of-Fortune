@@ -36,7 +36,6 @@ execute as @s[scores={jkpof.spawn_egg.dolphin=1..}] run function jkpof:state/1/s
 execute as @s[scores={jkpof.spawn_egg.drowned=1..}] run function jkpof:state/1/special_item/spawn_egg/hostile {entity: drowned}
 execute as @s[scores={jkpof.spawn_egg.enderman=1..}] run function jkpof:state/1/special_item/spawn_egg/hostile {entity: enderman}
 execute as @s[scores={jkpof.spawn_egg.endermite=1..}] run function jkpof:state/1/special_item/spawn_egg/hostile {entity: endermite}
-execute as @s[scores={jkpof.spawn_egg.frostbite=1..}] run function jkpof:state/1/special_item/spawn_egg/hostile {entity: frostbite}
 execute as @s[scores={jkpof.spawn_egg.goat=1..}] run function jkpof:state/1/special_item/spawn_egg/hostile {entity: goat}
 execute as @s[scores={jkpof.spawn_egg.guardian=1..}] run function jkpof:state/1/special_item/spawn_egg/hostile {entity: guardian}
 execute as @s[scores={jkpof.spawn_egg.hoglin=1..}] run function jkpof:state/1/special_item/spawn_egg/hostile {entity: hoglin}

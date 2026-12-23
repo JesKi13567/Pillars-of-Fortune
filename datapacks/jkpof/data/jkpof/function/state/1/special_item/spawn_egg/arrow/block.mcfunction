@@ -43,7 +43,6 @@ execute if items entity @s container.0 dolphin_spawn_egg run function jkpof:stat
 execute if items entity @s container.0 drowned_spawn_egg run function jkpof:state/1/special_item/spawn_egg/arrow/type {type: hostile, entity: drowned}
 execute if items entity @s container.0 enderman_spawn_egg run function jkpof:state/1/special_item/spawn_egg/arrow/type {type: hostile, entity: enderman}
 execute if items entity @s container.0 endermite_spawn_egg run function jkpof:state/1/special_item/spawn_egg/arrow/type {type: hostile, entity: endermite}
-function jkpof:state/frostbite/arrow
 execute if items entity @s container.0 goat_spawn_egg run function jkpof:state/1/special_item/spawn_egg/arrow/type {type: hostile, entity: goat}
 execute if items entity @s container.0 guardian_spawn_egg run function jkpof:state/1/special_item/spawn_egg/arrow/type {type: hostile, entity: guardian}
 execute if items entity @s container.0 hoglin_spawn_egg run function jkpof:state/1/special_item/spawn_egg/arrow/type {type: hostile, entity: hoglin}
@@ -97,7 +96,6 @@ execute if items entity @s container.0 sniffer_spawn_egg run summon sniffer
 execute if items entity @s container.0 snow_golem_spawn_egg run summon snow_golem
 execute if items entity @s container.0 squid_spawn_egg run summon squid
 execute if items entity @s container.0 strider_spawn_egg run summon strider
-execute if items entity @s container.0 sulfur_cube_spawn_egg run summon sulfur_cube
 execute if items entity @s container.0 tropical_fish_spawn_egg run summon tropical_fish
 execute if items entity @s container.0 turtle_spawn_egg run summon turtle
 execute if items entity @s container.0 wandering_trader_spawn_egg run summon wandering_trader

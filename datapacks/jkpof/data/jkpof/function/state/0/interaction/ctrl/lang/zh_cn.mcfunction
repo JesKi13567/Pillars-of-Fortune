@@ -271,8 +271,6 @@ data modify storage jk:pof txt.lobby.const.settings.special_rules.spawn_protect.
 data modify storage jk:pof txt.lobby.const.settings.special_rules.spawn_protect.name set value "出生点保护"
 data modify storage jk:pof txt.lobby.const.settings.special_rules.upside_down.lore set value "，柱子将在地面下方生成，部分事件会被影响。"
 data modify storage jk:pof txt.lobby.const.settings.special_rules.upside_down.name set value "颠倒模式"
-data modify storage jk:pof txt.lobby.const.settings.special_rules.zero_friction.lore set value "所有玩家和生物都没有摩擦力，碰撞均为弹性碰撞，且没有摔落伤害。"
-data modify storage jk:pof txt.lobby.const.settings.special_rules.zero_friction.name set value "零摩擦弹性碰撞试验场"
 data modify storage jk:pof txt.lobby.const.settings.team.p1 set value "队伍模式"
 data modify storage jk:pof txt.lobby.const.settings.team.p2 set value "（需设定柱子数）"
 data modify storage jk:pof txt.lobby.const.settings.team.p3 set value "分配"

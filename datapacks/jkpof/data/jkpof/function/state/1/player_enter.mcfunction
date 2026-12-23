@@ -22,7 +22,3 @@ execute if score #ctrl_double_health jkpof.int matches 1 run attribute @s max_he
 execute if score #ctrl_init_tool jkpof.int matches 1 run loot give @s loot jkpof:item/prop/shears
 execute if score #ctrl_bonus_chest jkpof.int matches 1 run loot give @s loot jkpof:item/prop/chest
 execute if score #ctrl_game_mode jkpof.int matches 1 run loot give @s loot jkpof:item/fishing
-execute if score #ctrl_zero_friction jkpof.int matches 1 run attribute @s air_drag_modifier base set 0
-execute if score #ctrl_zero_friction jkpof.int matches 1 run attribute @s friction_modifier base set 0
-execute if score #ctrl_zero_friction jkpof.int matches 1 run attribute @s fall_damage_multiplier base set 0
-execute if score #ctrl_zero_friction jkpof.int matches 1 run attribute @s bounciness base set 1

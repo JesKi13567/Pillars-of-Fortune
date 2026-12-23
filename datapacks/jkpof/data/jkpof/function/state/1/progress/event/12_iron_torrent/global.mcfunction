@@ -3,7 +3,7 @@ execute store result storage jk:pof data.iron_torrent.x int 1 run random value -
 execute store result storage jk:pof data.iron_torrent.z int 1 run random value -20..20
 
 # 铁
-execute if score #event_plus_12 jkpof.int matches 0 store result score #event_iron_torrent.order jkpof.int run random value 1..18
+execute if score #event_plus_12 jkpof.int matches 0 store result score #event_iron_torrent.order jkpof.int run random value 1..17
 execute if score #event_plus_12 jkpof.int matches 0 run data modify storage jk:pof data.iron_torrent.block set value "anvil"
 execute if score #event_plus_12 jkpof.int matches 0 if score #event_iron_torrent.order jkpof.int matches 2 run data modify storage jk:pof data.iron_torrent.block set value "chipped_anvil"
 execute if score #event_plus_12 jkpof.int matches 0 if score #event_iron_torrent.order jkpof.int matches 3 run data modify storage jk:pof data.iron_torrent.block set value "damaged_anvil"
@@ -32,7 +32,7 @@ execute if score #event_iron_torrent.oxidized jkpof.int matches 1 run data modif
 execute if score #event_iron_torrent.oxidized jkpof.int matches 2 run data modify storage jk:pof data.iron_torrent.oxidized set value "weathered_"
 execute if score #event_iron_torrent.oxidized jkpof.int matches 3 run data modify storage jk:pof data.iron_torrent.oxidized set value "oxidized_"
 
-execute if score #event_plus_12 jkpof.int matches 1 store result score #event_iron_torrent.order jkpof.int run random value 1..17
+execute if score #event_plus_12 jkpof.int matches 1 store result score #event_iron_torrent.order jkpof.int run random value 1..16
 execute if score #event_plus_12 jkpof.int matches 1 run data modify storage jk:pof data.iron_torrent.block set value "copper_block"
 execute if score #event_plus_12 jkpof.int matches 1 if score #event_iron_torrent.oxidized jkpof.int matches 1 run data modify storage jk:pof data.iron_torrent.block set value "exposed_copper"
 execute if score #event_plus_12 jkpof.int matches 1 if score #event_iron_torrent.oxidized jkpof.int matches 2 run data modify storage jk:pof data.iron_torrent.block set value "weathered_copper"

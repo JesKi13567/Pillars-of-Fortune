@@ -271,8 +271,6 @@ data modify storage jk:pof txt.lobby.const.settings.special_rules.spawn_protect.
 data modify storage jk:pof txt.lobby.const.settings.special_rules.spawn_protect.name set value "Spawn Protection"
 data modify storage jk:pof txt.lobby.const.settings.special_rules.upside_down.lore set value ", the pillars are under the ground, some events will be influenced."
 data modify storage jk:pof txt.lobby.const.settings.special_rules.upside_down.name set value "Upside Down Mode"
-data modify storage jk:pof txt.lobby.const.settings.special_rules.zero_friction.lore set value "All players & mobs have no friction, all collisions are perfectly elastic, and there is no fall damage."
-data modify storage jk:pof txt.lobby.const.settings.special_rules.zero_friction.name set value "Zero-Friction Elastic Collision Field"
 data modify storage jk:pof txt.lobby.const.settings.team.p1 set value "Team Mode"
 data modify storage jk:pof txt.lobby.const.settings.team.p2 set value "(Set Pillar Count First)"
 data modify storage jk:pof txt.lobby.const.settings.team.p3 set value " Distribute"

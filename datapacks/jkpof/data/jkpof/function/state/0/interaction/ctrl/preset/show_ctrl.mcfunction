@@ -30,5 +30,3 @@ scoreboard players remove #ctrl_bonus_chest jkpof.int 1
 function jkpof:state/0/interaction/ctrl/switcher {id: 'bonus_chest', item: 'chest'}
 scoreboard players remove #ctrl_spawn_protect jkpof.int 1
 function jkpof:state/0/interaction/ctrl/switcher {id: 'spawn_protect', item: 'glass'}
-scoreboard players remove #ctrl_zero_friction jkpof.int 1
-function jkpof:state/0/interaction/ctrl/switcher {id: 'zero_friction', item: 'slime_block'}

@@ -23,9 +23,6 @@ execute if score #prop.clock.random jkpof.int matches 3 if score #prop.clock.fre
 
 execute if score #prop.clock.random jkpof.int matches 4 run scoreboard players add #prop.clock.rate jkpof.int 1
 execute if score #prop.clock.random jkpof.int matches 4 if score #prop.clock.rate jkpof.int matches 4.. run scoreboard players set #prop.clock.rate jkpof.int 1
-execute if score #prop.clock.random jkpof.int matches 4 if score #prop.clock.rate jkpof.int matches 1 run time rate 1
-execute if score #prop.clock.random jkpof.int matches 4 if score #prop.clock.rate jkpof.int matches 2 run time rate 10
-execute if score #prop.clock.random jkpof.int matches 4 if score #prop.clock.rate jkpof.int matches 3 run time rate 100
 execute if score #prop.clock.random jkpof.int matches 4 if score #prop.clock.rate jkpof.int matches 1 run scoreboard players set #prop.clock.rate.show jkpof.int 1
 execute if score #prop.clock.random jkpof.int matches 4 if score #prop.clock.rate jkpof.int matches 2 run scoreboard players set #prop.clock.rate.show jkpof.int 10
 execute if score #prop.clock.random jkpof.int matches 4 if score #prop.clock.rate jkpof.int matches 3 run scoreboard players set #prop.clock.rate.show jkpof.int 100

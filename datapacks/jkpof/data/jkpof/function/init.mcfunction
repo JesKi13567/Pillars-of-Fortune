@@ -246,7 +246,6 @@ scoreboard objectives add jkpof.spawn_egg.dolphin used:dolphin_spawn_egg ""
 scoreboard objectives add jkpof.spawn_egg.drowned used:drowned_spawn_egg ""
 scoreboard objectives add jkpof.spawn_egg.enderman used:enderman_spawn_egg ""
 scoreboard objectives add jkpof.spawn_egg.endermite used:endermite_spawn_egg ""
-function jkpof:state/frostbite/score_new
 scoreboard objectives add jkpof.spawn_egg.goat used:goat_spawn_egg ""
 scoreboard objectives add jkpof.spawn_egg.guardian used:guardian_spawn_egg ""
 scoreboard objectives add jkpof.spawn_egg.hoglin used:hoglin_spawn_egg ""
@@ -656,14 +655,9 @@ summon text_display 12.5 66.05 -109.5 {Tags: ["jkpof", "jkpof_display_ctrl_bonus
 summon item_display 12.5 65.5 -109.5 {Tags: ["jkpof", "jkpof_display_ctrl_bonus_chest"], brightness: {block: 15, sky: 15}, CustomNameVisible: true, transformation: {left_rotation: [0f, 0f, 0f, 1f], right_rotation: [0f, 0f, 0f, 1f], scale: [.4f, .4f, .4f], translation: [0f, 0f, 0f]}, Rotation: [-135f, 0f]}
 
 # 出生点保护
-summon interaction 12.5 66.25 -109.5 {Tags: ["jkpof", "jkpof_ctrl", "jkpof_ctrl_spawn_protect"], response: true, width: .5, height: .5}
-summon text_display 12.5 67.05 -109.5 {Tags: ["jkpof", "jkpof_display_ctrl_spawn_protect"], brightness: {block: 15, sky: 15}, billboard: "center"}
-summon item_display 12.5 66.5 -109.5 {Tags: ["jkpof", "jkpof_display_ctrl_spawn_protect"], brightness: {block: 15, sky: 15}, CustomNameVisible: true, transformation: {left_rotation: [0f, 0f, 0f, 1f], right_rotation: [0f, 0f, 0f, 1f], scale: [.4f, .4f, .4f], translation: [0f, 0f, 0f]}, Rotation: [-135f, 0f]}
-
-# 零摩擦弹性碰撞试验场
-summon interaction 10.5 66.25 -111.5 {Tags: ["jkpof", "jkpof_ctrl", "jkpof_ctrl_zero_friction"], response: true, width: .5, height: .5}
-summon text_display 10.5 67.05 -111.5 {Tags: ["jkpof", "jkpof_display_ctrl_zero_friction"], brightness: {block: 15, sky: 15}, billboard: "center"}
-summon item_display 10.5 66.5 -111.5 {Tags: ["jkpof", "jkpof_display_ctrl_zero_friction"], brightness: {block: 15, sky: 15}, CustomNameVisible: true, transformation: {left_rotation: [0f, 0f, 0f, 1f], right_rotation: [0f, 0f, 0f, 1f], scale: [.4f, .4f, .4f], translation: [0f, 0f, 0f]}, Rotation: [-135f, 0f]}
+summon interaction 11.5 66.25 -110.5 {Tags: ["jkpof", "jkpof_ctrl", "jkpof_ctrl_spawn_protect"], response: true, width: .5, height: .5}
+summon text_display 11.5 67.05 -110.5 {Tags: ["jkpof", "jkpof_display_ctrl_spawn_protect"], brightness: {block: 15, sky: 15}, billboard: "center"}
+summon item_display 11.5 66.5 -110.5 {Tags: ["jkpof", "jkpof_display_ctrl_spawn_protect"], brightness: {block: 15, sky: 15}, CustomNameVisible: true, transformation: {left_rotation: [0f, 0f, 0f, 1f], right_rotation: [0f, 0f, 0f, 1f], scale: [.4f, .4f, .4f], translation: [0f, 0f, 0f]}, Rotation: [-135f, 0f]}
 
 ## 地图
 summon text_display -10.5 66.5 -110.5 {Tags: ["jkpof", "jkpof_display_ctrl_map"], brightness: {block: 15, sky: 15}, billboard: "center"}
